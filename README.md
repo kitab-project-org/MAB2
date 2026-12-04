@@ -15,6 +15,8 @@ the final publication of the (first phase of the) [KITAB project](https://kitab-
 |    |- Fihrist_catalogue/
 |    |- source_collections/
 |- Chapter2/
+|- Chapter3/
+|    |- yusuf-hadith-phrases.csv
 |- Chapter 5/
 |    |- Fig5.7-network_of_Maliki_scholars/
 |- README.md
